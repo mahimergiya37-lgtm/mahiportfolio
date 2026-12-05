@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Mahlet Mergiyiaw — web developer skilled in HTML5, CSS3 and JavaScript." />
+  <meta name="author" content="Mahlet Mergiyiaw" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Mahlet Mergiyiaw | Web Developer</title>
+
+  <script>
+    try {
+      var t = localStorage.getItem('portfolio-theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+  </script>
+
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <a class="logo" href="#hero" aria-label="Mahlet Mergiyiaw — back to top">
+        MM<span class="logo__dot"></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button"
+              aria-expanded="false" aria-controls="primaryNav"
+              aria-label="Open navigation menu">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary navigation">
+        <ul class="primary-nav__list">
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#education">Education</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme">
+        <span id="themeIcon" aria-hidden="true">🌙</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__eyebrow">Hello, I'm</p>
+          <h1 class="hero__title" id="hero-title">Mahlet Mergiyiaw</h1>
+          <p class="hero__role">
+            I am <span class="typed" id="typed"></span><span class="caret" aria-hidden="true"></span>
+          </p>
+          <p class="hero__text">
+           A third-year Computer Science student with a passion for problem-solving. From designing relational databases with Oracle SQL to building Java desktop applications and responsive web pages, I love bringing ideas to life through clean, structured code.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#projects">View my projects</a>
+            <a class="btn btn--ghost" href="#contact">Contact me</a>
+          </div>
+        </div>
+
+        <div class="hero__figure">
+          <img src="image/profile.jpg" alt="Portrait of Alex Doe" width="420" height="420" />
+        </div>
+      </div>
+    </section>
+
+<section class="section section--alt" id="about" aria-labelledby="about-title">
+  <div class="container">
+    <div class="section__head reveal">
+      <p class="section__eyebrow">About me</p>
+      <h2 class="section__title" id="about-title">A developer who cares about the details</h2>
+    </div>
+
+    <div class="about__grid">
+      <div class="reveal">
+        <p>
+          I'm Mahlet, a computer science student with a strong foundation in both backend logic 
+          and frontend design. I started coding by building simple HTML and CSS web pages, 
+          but my curiosity quickly led me to explore Object-Oriented Programming with Java 
+          and database management with Oracle SQL.
+        </p>
+        <p>
+          My approach to development is all about structure. Whether I'm writing SQL queries 
+          to normalize a database, building event-driven GUIs in Java Swing, or styling a 
+          responsive webpage, I focus on writing clean code that is efficient and easy to maintain.
+        </p>
+        <p>
+          <strong>Career goal:</strong> To join a dynamic tech team as a junior software 
+          engineer or database administrator, where I can continue to build robust systems, 
+          learn new technologies, and contribute to impactful projects.
+        </p>
+      </div>
+
+      <aside class="facts reveal" aria-label="about me">
+        <h3>about me</h3>
+        <ul>
+          <li><span>Location</span><strong>wolaita soddo,Ethiopia</strong></li>
+          <li><span>Focus</span><strong>Web Develop and Problem solving </strong></li>
+          <li><span>Tech Stack</span><strong>Java · SQL · HTML/CSS</strong></li>
+          <li><span>Tools</span><strong>NetBeans · VS Code</strong></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+    <!-- ================= EDUCATION & GOALS ================= -->
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__eyebrow">Education</p>
+          <h2 class="section__title" id="education-title">My academic journey</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <p class="timeline__date">2024 — Present</p>
+            <h3>BSc in Computer Science</h3>
+            <p><h4>Wolaita Sodo University</h4>Bachelor's degree in Computer Science. Coursework includes programming, algorithms, databases, and software engineering</p>
+          </li>
+          <li class="timeline__item reveal">
+            <p class="timeline__date">2020-2023</p>
+            <h3>High School Diploma — Natural Science</h3>
+            <p><h4 >Shumshiha High School</h4> High school diploma with concentration in science and mathematics.</p>
+          </li>
+          <li class="timeline__item reveal">
+            <p class="timeline__date">2011-2019</p>
+            <h3>Primary School</h3>
+            <p><h4 >Shumshiha primary School</h4>Completed primary education with focus on foundational subjects.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="section section--alt" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__eyebrow">Skills</p>
+           <h2 class="section__title" id="skills-title">What I Work With</h2>
+  <p class="section__subtitle">My core technical skills across web development, Java applications, and database management.</p>
+        </div>
+
+        <div class="skills__grid">
+          <article class="skill-card reveal">
+            <div class="skill-card__head"><span>HTML5</span><span>90%</span></div>
+            <div class="skill-bar"><span data-level="92"></span></div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card__head"><span>CSS3</span><span>85%</span></div>
+            <div class="skill-bar"><span data-level="85"></span></div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card__head"><span>JavaScript </span><span>75%</span></div>
+            <div class="skill-bar"><span data-level="75"></span></div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card__head"><span>C++ </span><span>85%</span></div>
+            <div class="skill-bar"><span data-level="85"></span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__eyebrow">Projects</p>
+          <h2 class="section__title" id="projects-title">Featured Projects</h2>
+      <p class="section__subtitle">A showcase of my technical skills across database management, Java desktop applications, and front-end web design.</p>
+        </div>
+
+        <div class="projects__grid">
+
+          <article class="project reveal">
+            <div class="project__media">
+              <img src="image/project1.jpg" alt="Screenshot of the Weather Now app dashboard" loading="lazy" />
+            </div>
+            <div class="project__body">
+              <h3>University Address & Student Management Database</h3>
+              <p>Designed and implemented an enterprise-grade relational database using Oracle SQL. The project features a complex Entity-Relationship (ER) model that accurately maps the relationship between university departments, faculty addresses, and student profiles. I implemented advanced SQL constraints (Primary/Foreign Keys, Check constraints) to maintain 100% data accuracy, and wrote optimized JOIN queries for efficient data retrieval.</p>
+              <ul class="tags">
+                <li class="tag"> Oracle SQL</li><li class="tag">DataBase</li> 
+              </ul>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__media">
+              <img src="image/project2.jpg" alt="Screenshot of the Task Tracker app with a list of tasks" loading="lazy" />
+            </div>
+            <div class="project__body">
+              <h3>Java Swing Calculator</h3>
+              <p>Developed a fully functional GUI calculator using Java Swing and Abstract Window Toolkit (AWT) within NetBeans. The application utilizes layout managers (GridLayout) to dynamically align buttons and implements ActionListener interfaces for responsive user interaction. It includes complex logic to handle continuous calculations, clear entry (CE/C) functions, and defensive programming to catch errors like division by zero.</p>
+              <ul class="tags">
+                <li class="tag"> Java Swing</li><li class="tag">AWT</li><li class="tag">NetBeans</li>
+              </ul>
+               
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__media">
+              <img src="image/project3.jpg" alt="Screenshot of the campus event landing page" loading="lazy" />
+            </div>
+            <div class="project__body">
+              <h3>Birthday Invitation Card Webpage</h3>
+              <p>Designed and developed a responsive digital invitation card using pure HTML and CSS. The project features a mobile-first layout utilizing CSS Flexbox for perfect element alignment and custom CSS animations to make the page feel festive. It demonstrates my ability to translate a visual design concept into clean, structured code, ensuring the invitation looks stunning on both desktop and mobile screens.</p>
+              <ul class="tags">
+                <li class="tag">HTML</li><li class="tag">CSS</li><li class="tag">built in VS Code</li>
+              </ul>
+               
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section section--alt" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__eyebrow">Contact</p>
+           <h2 class="section__title" id="contact-title">Let's Connect</h2>
+      <p class="section__subtitle">I'm currently open to internship opportunities and freelance projects.</p>
+        </div>
+
+        <div class="contact__grid">
+          <div class="reveal">
+             <p>Whether you have a question about my work, want to discuss a project, or just want to say hi, feel free to reach out. I'll get back to you as soon as possible.</p>
+            <ul class="contact__list">
+              <li class="contact-item">
+                <span aria-hidden="true">✉️</span>
+                <a href="mailto:mahimergiya37@gmail.com">mahimergiya37@gmail.com</a>
+              </li>
+              <li class="contact-item">
+                <span aria-hidden="true">💻</span>
+                <a href="https://github.com/mahimergiya37-lgtm" target="_blank" rel="noopener">https://github.com/mahimergiya37-lgtm</a>
+              </li>
+              <li class="contact-item">
+                <span aria-hidden="true">📍</span>
+                <span>Wolaita Sodo, Ethiopia</span>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="field">
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your full name"
+                     autocomplete="name" aria-describedby="nameError" required />
+              <p class="field__error" id="nameError" role="alert"></p>
+            </div>
+
+            <div class="field">
+              <label for="email">Email address</label>
+              <input type="email" id="email" name="email" placeholder="Enter your email"
+                     autocomplete="email" aria-describedby="emailError" required />
+              <p class="field__error" id="emailError" role="alert"></p>
+            </div>
+
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project enquiry"
+                     aria-describedby="subjectError" required />
+              <p class="field__error" id="subjectError" role="alert"></p>
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" maxlength="1000"
+                        placeholder="Tell me a little about your project…"
+                        aria-describedby="messageError messageCount" required></textarea>
+              <div class="field__meta">
+                <p class="field__error" id="messageError" role="alert"></p>
+                <span class="field__count" id="messageCount">0 / 1000</span>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--block">Send message</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__bottom">
+        <p>Designed & Built by Mahlet Mergiyawu © 2026. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Back to top">↑</button>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
